@@ -1,20 +1,18 @@
-<!DOCTYPE html><html lang="zh-Hant" class="scroll-smooth" style=""><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phoenix, Fung Lam Chan 陳鳳琳 | Writer, Creator, Observer, adventurer</title>
-  
-  <!-- Google Fonts: Cormorant Garamond (Classical Literary Serif), Outfit (Modern Literary Sans), Noto Serif TC, Liu Jian Mao Cao (Fallback Flowing Calligraphy) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Liu+Jian+Mao+Cao&amp;family=Noto+Serif+TC:wght@300;400;500;600&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
-  
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <script>
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Phoenix, Fung Lam Chan 陳鳳琳 | Writer, Creator, Observer, adventurer</title>
+<!-- Google Fonts: Cormorant Garamond (Classical Literary Serif), Outfit (Modern Literary Sans), Noto Serif TC, Liu Jian Mao Cao (Fallback Flowing Calligraphy) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Liu+Jian+Mao+Cao&amp;family=Noto+Serif+TC:wght@300;400;500;600&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;display=swap" rel="stylesheet"/>
+<!-- Font Awesome Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
     tailwind.config = {
       theme: {
         extend: {
@@ -73,55 +71,97 @@
       }
     }
   </script>
-
-  <style>
-    /* 珍珠貝母與深粉光學漸變背景 */
+<style>
+    /* 第 1 層：深邃午夜藍基底漸層 */
     body {
-      background: linear-gradient(135deg, #FFF0F5 0%, #FDF4F9 22%, #F1F5FD 52%, #FCEEF6 82%, #FFF2F7 100%);
-      color: #2D3748;
+      background-color: #060D1F;
+      background-image:
+        linear-gradient(160deg, rgba(6, 13, 31, 0.96) 0%, rgba(11, 23, 54, 0.92) 45%, rgba(16, 31, 69, 0.95) 100%);
+      color: #F1F5F9;
       overflow-x: hidden;
       font-family: 'Outfit', 'Noto Serif TC', sans-serif;
       position: relative;
+      min-height: 100vh;
     }
-
-    /* 虹彩珠光反射紋理 */
+    /* 第 2 層：半透明光暈與透視深度層（多層 radial-gradient 堆疊） */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
-      background: 
-        radial-gradient(circle at 18% 12%, rgba(255, 110, 166, 0.28) 0%, transparent 45%),
-        radial-gradient(circle at 86% 28%, rgba(214, 34, 98, 0.18) 0%, transparent 48%),
-        radial-gradient(circle at 50% 82%, rgba(198, 214, 255, 0.38) 0%, transparent 52%),
-        radial-gradient(circle at 80% 92%, rgba(255, 210, 226, 0.35) 0%, transparent 46%);
+      background:
+        radial-gradient(circle at 16% 14%, rgba(30, 64, 175, 0.34) 0%, rgba(15, 23, 42, 0.08) 42%, transparent 65%),
+        radial-gradient(circle at 84% 24%, rgba(56, 189, 248, 0.16) 0%, rgba(15, 23, 42, 0.05) 38%, transparent 62%),
+        radial-gradient(circle at 52% 76%, rgba(129, 140, 248, 0.18) 0%, rgba(11, 19, 43, 0.12) 48%, transparent 72%),
+        radial-gradient(circle at 78% 88%, rgba(255, 110, 166, 0.12) 0%, transparent 45%);
       pointer-events: none;
       z-index: -2;
     }
-
-    /* 珠光母貝流動毛玻璃卡片 */
+    /* 第 3 層：微弱透視光束／玻璃折射紋理，增強空間縱深與透明度感 */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        linear-gradient(125deg, rgba(255, 255, 255, 0.045) 0%, rgba(255, 255, 255, 0.01) 32%, transparent 60%),
+        repeating-linear-gradient(
+          0deg,
+          rgba(148, 163, 184, 0.025) 0px,
+          rgba(148, 163, 184, 0.025) 1px,
+          transparent 1px,
+          transparent 48px
+        );
+      pointer-events: none;
+      z-index: -1;
+    }
+    /* 半透明透視卡片層（可透出後方午夜藍與光暈層次） */
     .pearl-card {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 240, 248, 0.78) 45%, rgba(246, 250, 255, 0.88) 100%);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      border: 1.5px solid rgba(255, 255, 255, 0.95);
-      box-shadow: 
-        0 14px 36px -10px rgba(214, 34, 98, 0.16),
-        0 6px 18px -4px rgba(160, 175, 205, 0.22),
-        inset 0 1.5px 2px #FFFFFF,
-        inset 0 -1.5px 2px rgba(255, 164, 199, 0.2);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.86) 0%, rgba(241, 246, 255, 0.78) 50%, rgba(255, 244, 250, 0.82) 100%);
+      backdrop-filter: blur(20px) saturate(130%);
+      -webkit-backdrop-filter: blur(20px) saturate(130%);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow:
+        0 18px 42px -12px rgba(2, 6, 23, 0.65),
+        0 4px 16px rgba(56, 189, 248, 0.12),
+        inset 0 1px 1px rgba(255, 255, 255, 0.85);
       transition: all 0.38s cubic-bezier(0.16, 1, 0.3, 1);
       position: relative;
     }
-
     .pearl-card:hover {
       transform: translateY(-5px);
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 235, 246, 0.88) 45%, rgba(242, 248, 255, 0.95) 100%);
-      border-color: rgba(255, 110, 166, 0.75);
-      box-shadow: 
-        0 24px 50px -12px rgba(214, 34, 98, 0.28),
-        0 10px 24px -5px rgba(140, 155, 185, 0.26),
-        0 0 22px rgba(255, 164, 199, 0.38),
-        inset 0 2px 4px #FFFFFF;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.93) 0%, rgba(244, 248, 255, 0.86) 50%, rgba(255, 240, 248, 0.9) 100%);
+      border-color: rgba(255, 164, 199, 0.8);
+      box-shadow:
+        0 26px 54px -12px rgba(2, 6, 23, 0.78),
+        0 0 24px rgba(125, 211, 252, 0.25),
+        inset 0 1.5px 2px rgba(255, 255, 255, 0.95);
+    }
+    /* 午夜藍背景下的發光標題與標語 */
+    .author-name-prominent {
+      font-family: 'Times New Roman', Times, 'Cormorant Garamond', 'Noto Serif TC', serif;
+      background: linear-gradient(135deg, #FFFFFF 0%, #E0F2FE 35%, #FFA4C7 70%, #F8FAFC 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.04em;
+      line-height: 1.18;
+      font-weight: 600;
+      filter: drop-shadow(0 2px 18px rgba(125, 211, 252, 0.25));
+    }
+    .arphic-calligraphy-slogan {
+      font-family: 'Times New Roman', Times, 'Noto Serif TC', serif;
+      color: rgba(241, 245, 249, 0.92);
+      letter-spacing: 0.12em;
+      line-height: 1.5;
+      font-weight: 500;
+    }
+    .classic-garamond-sub {
+      font-family: 'Times New Roman', Times, 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      color: rgba(203, 213, 225, 0.85);
+      letter-spacing: 0.06em;
+      font-weight: 400;
+    }
+    .sparkle-icon {
+      filter: drop-shadow(0 0 8px rgba(125, 211, 252, 0.75));
     }
 
     /* 液態銀膠囊按鈕 */
@@ -142,7 +182,6 @@
         inset 0 1px 3px #FFFFFF;
       transform: translateY(-2px);
     }
-
     /* 深粉珍珠霓光主按鈕 */
     .pearl-glow-btn {
       background: linear-gradient(135deg, #B0164D 0%, #D62262 38%, #FF3E88 75%, #FFA4C7 100%);
@@ -160,7 +199,6 @@
         inset 0 2px 3px #FFFFFF;
       transform: translateY(-2px);
     }
-
     /* 橫向黑白照片專屬 16:9 相框 */
     .horizontal-photo-frame {
       background: linear-gradient(145deg, #FFFFFF 0%, #EEF2F7 100%);
@@ -184,68 +222,149 @@
       left: 170%;
     }
 
-    /* 放大後醒目的個人姓名樣式 (Large & Prominent Name) */
-    .author-name-prominent {
-      font-family: 'Times New Roman', Times, 'Cormorant Garamond', 'Noto Serif TC', serif;
-      background: linear-gradient(135deg, #4A051E 0%, #8C123D 25%, #D62262 55%, #FF3E88 80%, #7B88A1 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      letter-spacing: 0.04em;
-      line-height: 1.18;
-      font-weight: 600;
-      filter: drop-shadow(0 2px 14px rgba(214, 34, 98, 0.16));
+    /* 鼠標星芒跟隨與星塵微光效果 (Cursor Star Follower & Stardust) */
+    #cursor-star-follower {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.15s ease-out;
+      transform: translate(-50%, -50%);
+      mix-blend-mode: screen;
     }
-
-    /* 細緻典雅的標語樣式（Times New Roman，大小與英文相若） */
-    .arphic-calligraphy-slogan {
-      font-family: 'Times New Roman', Times, 'Noto Serif TC', serif;
-      color: #374151;
-      letter-spacing: 0.12em;
-      line-height: 1.5;
-      font-weight: 500;
+    #cursor-star-follower .star-symbol {
+      font-size: 19px;
+      line-height: 1;
+      color: rgba(255, 240, 250, 0.95);
+      text-shadow:
+        0 0 8px rgba(125, 211, 252, 0.9),
+        0 0 14px rgba(255, 164, 199, 0.8),
+        0 0 22px rgba(224, 242, 254, 0.6);
+      filter: drop-shadow(0 0 8px rgba(125, 211, 252, 0.8));
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), font-size 0.35s ease, filter 0.35s ease;
+      user-select: none;
+      display: inline-block;
     }
-
-    /* 經典 Cormorant Garamond 英文古典斜體（非手寫） */
-    .classic-garamond-sub {
-      font-family: 'Times New Roman', Times, 'Cormorant Garamond', Georgia, serif;
-      font-style: italic;
-      color: #64748B;
-      letter-spacing: 0.06em;
-      font-weight: 400;
+    #cursor-star-follower .star-glow-ring {
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0%, rgba(125, 211, 252, 0.35) 45%, rgba(255, 164, 199, 0.2) 70%, transparent 75%);
+      opacity: 0.65;
+      pointer-events: none;
+      transition: transform 0.3s ease, opacity 0.3s ease;
     }
-
-    .sparkle-icon {
-      filter: drop-shadow(0 0 6px rgba(255, 110, 166, 0.85));
+    /* 懸停可點擊元素時的優雅放大與光暈增強 */
+    #cursor-star-follower.hover-active .star-symbol {
+      transform: scale(1.48);
+      color: #FFFFFF;
+      filter: drop-shadow(0 0 12px rgba(255, 110, 166, 0.95)) drop-shadow(0 0 18px rgba(125, 211, 252, 0.9));
+    }
+    #cursor-star-follower.hover-active .star-glow-ring {
+      transform: scale(1.6);
+      opacity: 0.95;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(255, 164, 199, 0.5) 40%, rgba(56, 189, 248, 0.35) 70%, transparent 80%);
+    }
+    .stardust-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9998;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      will-change: transform, opacity;
+      mix-blend-mode: screen;
     }
   </style>
-</head>
+<style id="meteor-styles">  @keyframes meteorPass {
+    0% {
+      transform: rotate(-45deg) translateX(0);
+      opacity: 0;
+    }
+    12% {
+      opacity: 0.65;
+    }
+    35% {
+      opacity: 0.65;
+    }
+    75% {
+      transform: rotate(-45deg) translateX(-950px);
+      opacity: 0;
+    }
+    100% {
+      transform: rotate(-45deg) translateX(-950px);
+      opacity: 0;
+    }
+  }
+  .meteor-item {
+    position: absolute;
+    height: 1.5px;
+    border-radius: 9999px;
+    pointer-events: none;
+    transform: rotate(-45deg);
+    animation: meteorPass 11s cubic-bezier(0.25, 0.1, 0.25, 1) infinite;
+    opacity: 0;
+    filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.45));
+  }
+  .meteor-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 0 4px 1.5px rgba(255, 255, 255, 0.6), 0 0 8px 2.5px rgba(224, 242, 254, 0.45);
+  }
+  .meteor-trail-silver {
+    background: linear-gradient(90deg, rgba(255,255,255,0.7) 0%, rgba(240,249,255,0.55) 20%, rgba(203,213,225,0.35) 50%, rgba(255,164,199,0.15) 80%, transparent 100%);
+    box-shadow: 0 0 6px 1px rgba(255,255,255,0.4), 0 0 10px 2px rgba(224,242,254,0.3);
+  }
+  .meteor-trail-pearl {
+    background: linear-gradient(90deg, rgba(255,255,255,0.7) 0%, rgba(255,230,240,0.55) 20%, rgba(255,164,199,0.45) 50%, rgba(192,132,252,0.2) 80%, transparent 100%);
+    box-shadow: 0 0 7px 1px rgba(255,164,199,0.45), 0 0 12px 2px rgba(255,110,166,0.25);
+  }
+  .meteor-trail-sky {
+    background: linear-gradient(90deg, rgba(255,255,255,0.7) 0%, rgba(224,242,254,0.55) 20%, rgba(56,189,248,0.45) 55%, rgba(129,140,248,0.2) 85%, transparent 100%);
+    box-shadow: 0 0 6px 1px rgba(56,189,248,0.4), 0 0 10px 1.5px rgba(129,140,248,0.25);
+  }</style></head>
 <body class="selection:bg-pearl-200 selection:text-pearl-900">
-
-  <!-- 動態星芒粒子畫布 (Sparkle Stars Background Canvas) -->
-  <canvas id="sparkle-canvas" class="fixed inset-0 pointer-events-none -z-10" width="1280" height="5141"></canvas>
-
-  <!-- 漂浮星芒裝飾 (Static/Floating CSS Sparkles) -->
-  <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
-    <span class="absolute top-24 left-[12%] text-pearl-400 text-lg animate-twinkle select-none sparkle-icon">✦</span>
-    <span class="absolute top-40 right-[15%] text-purple-300 text-xl animate-twinkle-slow select-none sparkle-icon">✧</span>
-    <span class="absolute top-[48%] left-[8%] text-pink-400 text-sm animate-twinkle select-none sparkle-icon">✨</span>
-    <span class="absolute top-[65%] right-[10%] text-pearl-500 text-base animate-twinkle-slow select-none sparkle-icon">✦</span>
-    <span class="absolute bottom-28 left-[22%] text-purple-300 text-lg animate-twinkle select-none sparkle-icon">✧</span>
-    <span class="absolute bottom-44 right-[25%] text-pink-400 text-sm animate-twinkle-slow select-none sparkle-icon">✨</span>
-  </div>
-
-  <!-- 頂部導航 (Navigation) -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/75 border-b border-white/85 shadow-sm transition-all duration-300">
-    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-      <a href="#" class="group flex items-center gap-3">
-        <span class="w-10 h-10 rounded-full bg-gradient-to-tr from-pearl-500 via-white to-purple-300 p-[1.5px] shadow-sm flex items-center justify-center">
-          <span class="w-full h-full bg-white/95 rounded-full flex items-center justify-center text-sm font-semibold text-pearl-700 font-display">P</span>
-        </span>
-        <div class="flex flex-col">
-          <span class="font-serif tracking-widest text-lg font-medium text-slate-800 group-hover:text-pearl-600 transition-colors">陳鳳琳</span>
-          <span class="text-[11px] tracking-widest uppercase text-slate-400 font-sans font-medium -mt-0.5">Phoenix, Fung Lam Chan</span>
-        </div>
-      </a>
+<!-- 鼠標星芒跟隨容器 (Cursor Star Follower) -->
+<div aria-hidden="true" id="cursor-star-follower">
+<div class="star-glow-ring"></div>
+<span class="star-symbol">✦</span>
+</div>
+<!-- 動態星芒粒子畫布 (Sparkle Stars Background Canvas) -->
+<canvas class="fixed inset-0 pointer-events-none -z-10" height="5474" id="sparkle-canvas" width="1280"></canvas>
+<!-- 漂浮星芒裝飾 (Static/Floating CSS Sparkles) -->
+<div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
+<span class="absolute top-24 left-[12%] text-pearl-400 text-lg animate-twinkle select-none sparkle-icon">✦</span>
+<span class="absolute top-40 right-[15%] text-sky-300 text-xl animate-twinkle-slow select-none sparkle-icon">✧</span>
+<span class="absolute top-[48%] left-[8%] text-pink-400 text-sm animate-twinkle select-none sparkle-icon">✨</span>
+<span class="absolute top-[65%] right-[10%] text-sky-400 text-base animate-twinkle-slow select-none sparkle-icon">✦</span>
+<span class="absolute bottom-28 left-[22%] text-purple-300 text-lg animate-twinkle select-none sparkle-icon">✧</span>
+<span class="absolute bottom-44 right-[25%] text-pink-400 text-sm animate-twinkle-slow select-none sparkle-icon">✨</span>
+</div><div aria-hidden="true" class="fixed inset-0 pointer-events-none -z-10 overflow-hidden" id="meteor-container"><div class="meteor-item meteor-trail-silver w-[180px] top-[2%] right-[10%]" style="animation-delay: 0.5s; animation-duration: 10.5s;"></div><div class="meteor-item meteor-trail-pearl w-[160px] top-[10%] right-[32%]" style="animation-delay: 4.8s; animation-duration: 11.8s;"></div><div class="meteor-item meteor-trail-sky w-[210px] top-[18%] right-[6%]" style="animation-delay: 2.2s; animation-duration: 11s;"></div><div class="meteor-item meteor-trail-silver w-[170px] top-[26%] right-[48%]" style="animation-delay: 7.2s; animation-duration: 13.2s;"></div><div class="meteor-item meteor-trail-pearl w-[190px] top-[34%] right-[18%]" style="animation-delay: 1.2s; animation-duration: 12.5s;"></div><div class="meteor-item meteor-trail-sky w-[210px] top-[42%] right-[62%]" style="animation-delay: 5.6s; animation-duration: 11.5s;"></div><div class="meteor-item meteor-trail-silver w-[180px] top-[50%] right-[8%]" style="animation-delay: 8.8s; animation-duration: 12.8s;"></div><div class="meteor-item meteor-trail-pearl w-[160px] top-[58%] right-[38%]" style="animation-delay: 3.4s; animation-duration: 10.8s;"></div><div class="meteor-item meteor-trail-sky w-[210px] top-[66%] right-[15%]" style="animation-delay: 9.2s; animation-duration: 13.5s;"></div><div class="meteor-item meteor-trail-silver w-[190px] top-[74%] right-[52%]" style="animation-delay: 2.6s; animation-duration: 11.8s;"></div><div class="meteor-item meteor-trail-pearl w-[170px] top-[82%] right-[22%]" style="animation-delay: 6.2s; animation-duration: 12.2s;"></div><div class="meteor-item meteor-trail-sky w-[210px] top-[90%] right-[40%]" style="animation-delay: 4.1s; animation-duration: 11.2s;"></div><div class="meteor-item meteor-trail-silver w-[180px] top-[95%] right-[12%]" style="animation-delay: 8.2s; animation-duration: 12.6s;"></div></div>
+<!-- 頂部導航 (Navigation) -->
+<header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/70 border-b border-white/10 shadow-sm transition-all duration-300">
+<div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+<a class="group flex items-center gap-3" href="#">
+<span class="w-10 h-10 rounded-full bg-gradient-to-tr from-pearl-500 via-sky-300 to-purple-400 p-[1.5px] shadow-sm flex items-center justify-center">
+<span class="w-full h-full bg-slate-900/95 rounded-full flex items-center justify-center text-sm font-semibold text-pearl-400 font-display">P</span>
+</span>
+<div class="flex flex-col">
+<span class="font-serif tracking-widest text-lg font-medium text-slate-100 group-hover:text-pearl-400 transition-colors">陳鳳琳</span>
+<span class="text-[11px] tracking-widest uppercase text-slate-400 font-sans font-medium -mt-0.5">Phoenix, Fung Lam Chan</span>
+</div>
+</a>
 
       <!-- 導航連結 -->
       <nav class="hidden md:flex items-center gap-8 text-sm tracking-wide text-slate-600 font-sans font-normal">
