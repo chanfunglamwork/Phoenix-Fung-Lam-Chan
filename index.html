@@ -1,12 +1,12 @@
 <!DOCTYPE html><html lang="zh-Hant" class="scroll-smooth" style=""><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phoenix, Fung Lam Chan 陳鳳琳 | Writer, Creator, Observer, Adventurer</title>
+  <title>Phoenix, Fung Lam Chan 陳鳳琳 | Writer, Creator, Observer, adventurer</title>
   
   <!-- Google Fonts: Cormorant Garamond (Classical Literary Serif), Outfit (Modern Literary Sans), Noto Serif TC, Liu Jian Mao Cao (Fallback Flowing Calligraphy) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Liu+Jian+Mao+Cao&family=Noto+Serif+TC:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Liu+Jian+Mao+Cao&amp;family=Noto+Serif+TC:wght@300;400;500;600&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
   
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -75,25 +75,164 @@
   </script>
 
   <style>
-    /* 午夜星空藍 Midnight Navy 光學漸變背景 */
+    /* 珍珠貝母與深粉光學漸變背景 */
     body {
-      background: linear-gradient(135deg, #0B132B 0%, #131E3A 35%, #1C2541 70%, #0F172A 100%);
-      color: #F1F5F9;
+      background: linear-gradient(135deg, #FFF0F5 0%, #FDF4F9 22%, #F1F5FD 52%, #FCEEF6 82%, #FFF2F7 100%);
+      color: #2D3748;
       overflow-x: hidden;
       font-family: 'Outfit', 'Noto Serif TC', sans-serif;
       position: relative;
     }
 
-    /* 深藍夜空中的微光星雲與珍珠光暈反射 */
+    /* 虹彩珠光反射紋理 */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
       background: 
-        radial-gradient(circle at 18% 12%, rgba(255, 110, 166, 0.16) 0%, transparent 45%),
-        radial-gradient(circle at 86% 28%, rgba(56, 189, 248, 0.14) 0%, transparent 48%),
-        radial-gradient(circle at 50% 82%, rgba(129, 140, 248, 0.16) 0%, transparent 52%),
-        radial-gradient(circle at 80% 92%, rgba(214, 34, 98, 0.15) 0%,
+        radial-gradient(circle at 18% 12%, rgba(255, 110, 166, 0.28) 0%, transparent 45%),
+        radial-gradient(circle at 86% 28%, rgba(214, 34, 98, 0.18) 0%, transparent 48%),
+        radial-gradient(circle at 50% 82%, rgba(198, 214, 255, 0.38) 0%, transparent 52%),
+        radial-gradient(circle at 80% 92%, rgba(255, 210, 226, 0.35) 0%, transparent 46%);
+      pointer-events: none;
+      z-index: -2;
+    }
+
+    /* 珠光母貝流動毛玻璃卡片 */
+    .pearl-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 240, 248, 0.78) 45%, rgba(246, 250, 255, 0.88) 100%);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 
+        0 14px 36px -10px rgba(214, 34, 98, 0.16),
+        0 6px 18px -4px rgba(160, 175, 205, 0.22),
+        inset 0 1.5px 2px #FFFFFF,
+        inset 0 -1.5px 2px rgba(255, 164, 199, 0.2);
+      transition: all 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+
+    .pearl-card:hover {
+      transform: translateY(-5px);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 235, 246, 0.88) 45%, rgba(242, 248, 255, 0.95) 100%);
+      border-color: rgba(255, 110, 166, 0.75);
+      box-shadow: 
+        0 24px 50px -12px rgba(214, 34, 98, 0.28),
+        0 10px 24px -5px rgba(140, 155, 185, 0.26),
+        0 0 22px rgba(255, 164, 199, 0.38),
+        inset 0 2px 4px #FFFFFF;
+    }
+
+    /* 液態銀膠囊按鈕 */
+    .silver-pill {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(245, 248, 254, 0.92) 50%, rgba(255, 242, 249, 0.92) 100%);
+      border: 1px solid rgba(215, 225, 240, 0.9);
+      box-shadow: 
+        0 3px 12px rgba(160, 175, 200, 0.18),
+        inset 0 1px 2px #FFFFFF;
+      transition: all 0.3s ease;
+    }
+    .silver-pill:hover {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FFEBF4 55%, #F0F4FC 100%);
+      border-color: #FFA4C7;
+      box-shadow: 
+        0 6px 20px rgba(214, 34, 98, 0.24),
+        0 0 14px rgba(255, 164, 199, 0.4),
+        inset 0 1px 3px #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* 深粉珍珠霓光主按鈕 */
+    .pearl-glow-btn {
+      background: linear-gradient(135deg, #B0164D 0%, #D62262 38%, #FF3E88 75%, #FFA4C7 100%);
+      background-size: 200% auto;
+      box-shadow: 
+        0 6px 24px rgba(214, 34, 98, 0.38),
+        inset 0 1.5px 2px rgba(255, 255, 255, 0.65);
+      transition: all 0.4s ease;
+    }
+    .pearl-glow-btn:hover {
+      background-position: right center;
+      box-shadow: 
+        0 10px 30px rgba(214, 34, 98, 0.52),
+        0 0 20px rgba(255, 110, 166, 0.65),
+        inset 0 2px 3px #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* 橫向黑白照片專屬 16:9 相框 */
+    .horizontal-photo-frame {
+      background: linear-gradient(145deg, #FFFFFF 0%, #EEF2F7 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 
+        0 14px 34px -10px rgba(120, 135, 160, 0.28),
+        0 0 0 1px rgba(255, 164, 199, 0.38);
+      position: relative;
+      overflow: hidden;
+    }
+    .horizontal-photo-frame::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -140%; width: 70%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.75), transparent);
+      transform: skewX(-25deg);
+      transition: 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+    }
+    .horizontal-photo-frame:hover::after {
+      left: 170%;
+    }
+
+    /* 放大後醒目的個人姓名樣式 (Large & Prominent Name) */
+    .author-name-prominent {
+      font-family: 'Times New Roman', Times, 'Cormorant Garamond', 'Noto Serif TC', serif;
+      background: linear-gradient(135deg, #4A051E 0%, #8C123D 25%, #D62262 55%, #FF3E88 80%, #7B88A1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.04em;
+      line-height: 1.18;
+      font-weight: 600;
+      filter: drop-shadow(0 2px 14px rgba(214, 34, 98, 0.16));
+    }
+
+    /* 細緻典雅的標語樣式（Times New Roman，大小與英文相若） */
+    .arphic-calligraphy-slogan {
+      font-family: 'Times New Roman', Times, 'Noto Serif TC', serif;
+      color: #374151;
+      letter-spacing: 0.12em;
+      line-height: 1.5;
+      font-weight: 500;
+    }
+
+    /* 經典 Cormorant Garamond 英文古典斜體（非手寫） */
+    .classic-garamond-sub {
+      font-family: 'Times New Roman', Times, 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      color: #64748B;
+      letter-spacing: 0.06em;
+      font-weight: 400;
+    }
+
+    .sparkle-icon {
+      filter: drop-shadow(0 0 6px rgba(255, 110, 166, 0.85));
+    }
+  </style>
+</head>
+<body class="selection:bg-pearl-200 selection:text-pearl-900">
+
+  <!-- 動態星芒粒子畫布 (Sparkle Stars Background Canvas) -->
+  <canvas id="sparkle-canvas" class="fixed inset-0 pointer-events-none -z-10" width="1280" height="5141"></canvas>
+
+  <!-- 漂浮星芒裝飾 (Static/Floating CSS Sparkles) -->
+  <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
+    <span class="absolute top-24 left-[12%] text-pearl-400 text-lg animate-twinkle select-none sparkle-icon">✦</span>
+    <span class="absolute top-40 right-[15%] text-purple-300 text-xl animate-twinkle-slow select-none sparkle-icon">✧</span>
+    <span class="absolute top-[48%] left-[8%] text-pink-400 text-sm animate-twinkle select-none sparkle-icon">✨</span>
+    <span class="absolute top-[65%] right-[10%] text-pearl-500 text-base animate-twinkle-slow select-none sparkle-icon">✦</span>
+    <span class="absolute bottom-28 left-[22%] text-purple-300 text-lg animate-twinkle select-none sparkle-icon">✧</span>
+    <span class="absolute bottom-44 right-[25%] text-pink-400 text-sm animate-twinkle-slow select-none sparkle-icon">✨</span>
+  </div>
 
   <!-- 頂部導航 (Navigation) -->
   <header class="sticky top-0 z-50 backdrop-blur-md bg-white/75 border-b border-white/85 shadow-sm transition-all duration-300">
